@@ -22,6 +22,6 @@ body:
   - type: textarea
     id: environment
     attributes:
-      label: 環境と版（任意）
+      label: 環境とバージョン（任意）
     validations:
       required: false

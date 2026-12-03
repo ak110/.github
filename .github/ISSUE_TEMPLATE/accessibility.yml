@@ -5,23 +5,27 @@ body:
     id: goal
     attributes:
       label: しようとしたこと
+      description: 題には、どの画面や操作でどんな障壁があったかを書いてください。この欄には、何をしようとしたかを書いてください。
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
       label: 起きたこと
+      description: どの操作で何が起き、何ができなかったかを書いてください。判断に必要な長い記録があれば、貼り付けずに参照先を示してください。
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
       label: 期待した結果
+      description: どのように操作できるとよかったかを書いてください。
     validations:
       required: true
   - type: textarea
     id: environment
     attributes:
       label: 環境や支援技術（任意）
+      description: 状況の確認に必要なOS、ブラウザー、支援技術などがあれば書いてください。
     validations:
       required: false
